@@ -46,6 +46,7 @@ json.dump(picks,open(os.path.join(DATA,'picks.json'),'w'))
 
 # ---- Recommended order (default sort on the site). Rough, relative only:
 #  brand weight (Ferrari/Lamborghini first) + price level (dearer first) + value vs. market (cheaper than expected first)
+#  + registration age (older = lower Malaysian import duty)
 #  + freshness: cars first seen today/yesterday (NEW) come first, then a boost fading over 7 days
 BRAND_W={'FERRARI':3.0,'LAMBO':3.0,'ROLLSROYCE':1.6,'MCLAREN':1.2,'BENTLEY':1.0,'PORSCHE':0.6,'MASERATI':0.0}
 fam_med={}
@@ -59,6 +60,7 @@ for r in d:
     if r['id'] in picks: sc+=0.4
     if r['flag']: sc-=1
     if age(r)<12: sc-=0.2                                                     # still has to wait in Japan
+    sc+=min(1.2,max(0,age(r))*0.025)                                         # older registration = lower Malaysian duty: +0.3/yr, max +1.2
     ds=days_since(r.get('first'))                                            # freshness:
     if ds<=NEW_DAYS: sc+=10                                                   #  new today/yesterday -> top block
     elif ds<BOOST_DAYS: sc+=1.5*(BOOST_DAYS-ds)/(BOOST_DAYS-NEW_DAYS)         #  then fades out over a week

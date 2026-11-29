@@ -50,7 +50,7 @@
 - **车型**：选中品牌后出现该品牌的车型系列（Porsche 911 细分见第 1 节）
 - **马来西亚进口**：全部 / 可立即进口 / 需在日本等待
 - **来源**：全部 / Cornes Motors / Carsensor / 近 2 天新上架
-- **排序**：**推荐排序（默认，近 2 天新上架的车排最前，见第 3 节）**、登记日期最新、价格低→高、价格高→低、里程最少
+- **排序**：**推荐排序（默认，近 2 天新上架的车排最前，见第 3 节）**、登记日期最新、登记日期最早、价格低→高、价格高→低、里程最少
 - **汇率**：1 JPY = X MYR，默认 `0.0258`（约值，可在页面修改，记忆在浏览器本地）
 
 ### 车辆卡片
@@ -105,6 +105,7 @@
 - 价格：+1.5 × log10(含税价 ÷ 1000 万日元)，越贵越靠前；价格面议用同车型中位价
 - 性价比：+6 × 相对市场的折扣（上限 ±25%），比预期价便宜越多越靠前
 - 加减分：WARMGLOW 精选 +0.4；需在日本等待进口 −0.2；左右舵冲突 −1
+- 登记日期：登记越早越靠前（马来西亚进口税按车龄折算，越早的车税越低），每满 1 年 +0.3，上限 +1.2（满 4 年）；只有登记年份时按当年 12 月算
 - 新上架：`data/cars.json` 为每台车记录首次出现日期 `first`（马来西亚日期）。今天或昨天首次出现的车 +10（整体排在最前，带「新 / NEW」标签），之后第 2–6 天加分逐日递减（+1.5 → +0.3），第 7 天起不再加分。2026-11-21 已在售的车 `first` 记为 2026-11-21
 
 ---
@@ -203,3 +204,4 @@ tools/
 | 2026-11-27 | 每日增量更新（第二次）：695 台（新增 13、售出 12、调价 14）；Carsensor 新增 Urus SE、Black Badge Cullinan ×2、Grecale Modena、MC20 Cielo 及 8 台 911（Targa 4 ×2 / Targa 4S / Carrera / Carrera T / Carrera GTS ×2 / GT3 Touring），Cornes 店 Huracán Sterrato 与 Cornes 同车去重；售出 296 GTS、Grecale GT、Artura Spider 及 8 台 911；Cornes 下架 F8 Tributo，Continental GT Speed（2024）降价 100 万円，其余无变化 |
 | 2026-11-29 | 每日增量更新：696 台（新增 18、售出 17、调价 24）；Cornes 新增 Ferrari Roma Spider（名古屋），下架 Black Badge Spectre、Bentayga Azure（该车仍在 Carsensor 上，改为 Carsensor 来源），Black Friday 降价 5 台（Black Badge Cullinan ×2、Cullinan、Continental GTC Azure、Flying Spur Azure）；Carsensor 新增 296 GTB、Roma Spider、Urus Performante、Urus SE、Grecale GT 及 11 台 911（Turbo S / GT3 Touring / Targa 4 GTS / Carrera GTS ×2 / Carrera ×4 / Carrera Cabriolet ×2），售出 Purosangue、Urus S、Flying Spur Speed、3 台 Maserati 及 9 台 911；Carsensor 上 41 台与 Cornes 同价的 Cornes 店车未抓详情 |
 | 2026-11-29 | 每日增量更新（第二次）：695 台（新增 4、售出 5、调价 5）；Carsensor 新增 Ferrari 296 GTS、12Cilindri、Maserati Grecale Trofeo、911 Carrera Cabriolet，Cornes 店 Huracán Sterrato / Black Badge Cullinan 与 Cornes 同车去重；售出 Grecale GT、Grecale Trofeo、McLaren 750S、911 GT3 RS、911 Carrera 4；Bentley 3 台、Grecale Modena、911 Carrera GTS 小幅降价；Cornes 两个页面无变化 |
+| 2026-11-30 | 新增排序「登记日期最早」（只有年份的车按年中计算，同月按推荐分数）；推荐排序加入登记日期，越早越靠前（每年 +0.3，上限 +1.2），因马来西亚进口税随车龄降低 |
