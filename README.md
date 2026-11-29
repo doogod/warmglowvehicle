@@ -5,7 +5,7 @@
 - 线上地址：https://doogod.github.io/warmglowvehicle/
 - 托管：GitHub Pages（`main` 分支，根目录 `/`）
 - 网页为单文件：`index.html`（数据内嵌，图片直接引用来源网站的原图地址）
-- 最近一次数据更新：2026-11-27
+- 最近一次数据更新：2026-11-29
 
 ---
 
@@ -201,3 +201,4 @@ tools/
 | 2026-11-25 | 详情页与大图的照片滑动改为跟手轮播（3 张预载、GPU 位移动画、按速度判断轻扫、回弹），改善 iPad 上切换生硬、闪白的问题 |
 | 2026-11-27 | 每日增量更新：694 台（新增 14、售出 13、调价 3）；Carsensor 新增 296 GTB、Roma、Roma Spider、Rolls-Royce Spectre、Ghibli Trofeo、GranTurismo Trofeo、750S Spider 及 5 台 911（Carrera ×2 / Carrera T / Targa 4 / Carrera 4 GTS），售出 Roma Spider、7 台 Maserati（Grecale ×5 / Levante ×2）、McLaren GTS、911 Carrera T；Cornes 新增 Continental GT V8 Cornes 60th Edition、Continental GT Speed（原 Carsensor 上同车 2 台随之去重），Ferrari 页无变化 |
 | 2026-11-27 | 每日增量更新（第二次）：695 台（新增 13、售出 12、调价 14）；Carsensor 新增 Urus SE、Black Badge Cullinan ×2、Grecale Modena、MC20 Cielo 及 8 台 911（Targa 4 ×2 / Targa 4S / Carrera / Carrera T / Carrera GTS ×2 / GT3 Touring），Cornes 店 Huracán Sterrato 与 Cornes 同车去重；售出 296 GTS、Grecale GT、Artura Spider 及 8 台 911；Cornes 下架 F8 Tributo，Continental GT Speed（2024）降价 100 万円，其余无变化 |
+| 2026-11-29 | 每日增量更新：696 台（新增 18、售出 17、调价 24）；Cornes 新增 Ferrari Roma Spider（名古屋），下架 Black Badge Spectre、Bentayga Azure（该车仍在 Carsensor 上，改为 Carsensor 来源），Black Friday 降价 5 台（Black Badge Cullinan ×2、Cullinan、Continental GTC Azure、Flying Spur Azure）；Carsensor 新增 296 GTB、Roma Spider、Urus Performante、Urus SE、Grecale GT 及 11 台 911（Turbo S / GT3 Touring / Targa 4 GTS / Carrera GTS ×2 / Carrera ×4 / Carrera Cabriolet ×2），售出 Purosangue、Urus S、Flying Spur Speed、3 台 Maserati 及 9 台 911；Carsensor 上 41 台与 Cornes 同价的 Cornes 店车未抓详情 |
