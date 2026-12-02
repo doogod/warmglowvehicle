@@ -5,7 +5,7 @@
 - 线上地址：https://doogod.github.io/warmglowvehicle/
 - 托管：GitHub Pages（`main` 分支，根目录 `/`）
 - 网页为单文件：`index.html`（数据内嵌，图片直接引用来源网站的原图地址）
-- 最近一次数据更新：2026-11-30
+- 最近一次数据更新：2026-12-02
 
 ---
 
@@ -206,3 +206,4 @@ tools/
 | 2026-11-29 | 每日增量更新（第二次）：695 台（新增 4、售出 5、调价 5）；Carsensor 新增 Ferrari 296 GTS、12Cilindri、Maserati Grecale Trofeo、911 Carrera Cabriolet，Cornes 店 Huracán Sterrato / Black Badge Cullinan 与 Cornes 同车去重；售出 Grecale GT、Grecale Trofeo、McLaren 750S、911 GT3 RS、911 Carrera 4；Bentley 3 台、Grecale Modena、911 Carrera GTS 小幅降价；Cornes 两个页面无变化 |
 | 2026-11-30 | 新增排序「登记日期最早」（只有年份的车按年中计算，同月按推荐分数）；推荐排序加入登记日期，越早越靠前（每年 +0.3，上限 +1.2），因马来西亚进口税随车龄降低 |
 | 2026-11-30 | 每日增量更新：692 台（新增 10、售出 13、调价约 14 台本体价 + 约 40 台仅支付总额微调）；Carsensor 新增 296 GTB、Roma、Bentayga Speed、Levante GT Hybrid ×2、Quattroporte Modena、Grecale GT 及 3 台 911（Carrera GTS / Carrera / Carrera 4 GTS Cabriolet），Cornes 店 Huracán Sterrato 与 Cornes 同车去重；售出 296 GTB、Roma Spider、Bentayga Hybrid Azure、Levante Modena S、750S 及 7 台 911；Cornes 下架 Purosangue，Roma 降价 200 万円，/usedcar 页无变化（未写 cornes_page，状态手工同步）；AU7052612595 列表价格显示为 0，沿用原价 |
+| 2026-12-02 | 每日增量更新：692 台（新增 18、售出 18、调价 7）；Carsensor 新增 Roma Spider、Portofino M、Purosangue、Grecale GT、Ghibli Trofeo、Artura Spider、750S Spider 及 11 台 911（Carrera ×4 / Carrera GTS ×3 / Carrera T / Carrera 4 GTS / Targa 4 GTS / Carrera Cabriolet），Cornes 店 Huracán Sterrato 与 Cornes 同车去重；售出 Portofino M、Huracán Sterrato、Bentley 3 台（Continental GT Azure / Bentayga Azure / Bentayga Speed）、Maserati 3 台（Levante Modena / Grecale GT ×2）及 8 台 911；Cornes Ferrari 页下架 296 GTS（芝）、Roma Spider（大阪），/usedcar 页无变化（未写 cornes_page，状态手工同步）；Carsensor 降价 7 台（Continental GT Speed −80 万、750S −100 万等）；42 台与 Cornes 同价的 Cornes 店车未抓详情 |
