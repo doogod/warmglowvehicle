@@ -148,7 +148,7 @@ def model_ml(m,h):
     base={'アルトゥーラ':'Artura','アルトゥーラスパイダー':'Artura Spider','GT':'GT','GTS':'GTS','750S':'750S','750Sスパイダー':'750S Spider','720S':'720S','720Sスパイダー':'720S Spider'}.get(m,m)
     return base, base.replace(' Spider','')
 FE_M={"ローマスパイダー":"Roma Spider","ローマ":"Roma","296GTS":"296 GTS","296GTB":"296 GTB","プロサングエ":"Purosangue","ポルトフィーノM":"Portofino M","12チリンドリ":"12Cilindri","F8トリブート":"F8 Tributo"}
-RR_M={"ブラックバッジゴースト":"Black Badge Ghost","スペクター":"Spectre","ブラックバッジスペクター":"Black Badge Spectre","ブラックバッジカリナン":"Black Badge Cullinan","カリナン":"Cullinan","ゴースト":"Ghost"}
+RR_M={"ブラックバッジゴースト":"Black Badge Ghost","スペクター":"Spectre","ブラックバッジスペクター":"Black Badge Spectre","ブラックバッジカリナン":"Black Badge Cullinan","カリナン":"Cullinan","ゴースト":"Ghost","ファントム":"Phantom"}
 def model_cs(x):
     b=x['b']; m=x.get('model') or ''; h=re.sub(r'^\S+\s*','',x.get('h1',''))
     if not m and b=='FE' and 'ローマ' in h: m='ローマ'
