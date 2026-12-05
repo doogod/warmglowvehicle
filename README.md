@@ -5,7 +5,7 @@
 - 线上地址：https://doogod.github.io/warmglowvehicle/
 - 托管：GitHub Pages（`main` 分支，根目录 `/`）
 - 网页为单文件：`index.html`（数据内嵌，图片直接引用来源网站的原图地址）
-- 最近一次数据更新：2026-12-04
+- 最近一次数据更新：2026-12-05
 
 ---
 
@@ -210,3 +210,4 @@ tools/
 | 2026-12-02 | 每日增量更新（第二次）：691 台（新增 5、售出 6、调价 9）；Carsensor 新增 Flying Spur Speed、Bentayga Mulliner（价格面议）、Grecale Trofeo、911 Carrera GTS、911 Carrera Cabriolet，Cornes 店 Huracán Sterrato 与 Cornes 同车去重；售出 Flying Spur Speed、Ghibli Trofeo、Levante GT Hybrid、750S Spider、911 GT3 Touring、911 Carrera GTS；Flying Spur Mulliner 降价约 100 万，其余为支付总额小幅调整；Cornes 两个页面无变化（未写 cornes_page）；42 台与 Cornes 同价的 Cornes 店车未抓详情 |
 | 2026-12-03 | 每日增量更新：698 台（新增 12、售出 5、调价 10）；Cornes /usedcar 新增 Black Badge Cullinan Series II（大阪，2026 年 10 月登记），Cullinan Series II 降价 150 万円，Ferrari 页无变化；Carsensor 新增 Black Badge Spectre、Cullinan（价格面议）、Grecale GT ×2（其中一台仅 1 张照片）、Levante Trofeo 及 6 台 911（Carrera ×3 / Carrera 4S / Carrera GTS / Carrera 4 GTS），Cornes 店 Huracán Sterrato 与 Cornes 同车去重；售出 Ghibli Trofeo、Grecale GT、911 Targa 4 / Carrera / Carrera S；Carsensor 调价 9 台（降价 8 台：Roma Spider −200 万、Urus SE −305 万、911 Carrera GTS / GT3 Touring −100 万等；Levante GT Hybrid +50 万）；42 台与 Cornes 同价的 Cornes 店车未抓详情 |
 | 2026-12-04 | 每日增量更新：707 台（新增 15、售出 6、调价 24）；Cornes /usedcar 新增 Bentayga Speed（大阪，2026 年 11 月登记，原 Carsensor 上同车随之转为 Cornes 来源），Ferrari 页新增 Portofino M（芝，2022），其余无变化；Carsensor 新增 Roma、Urus Performante、Rolls-Royce Phantom、Continental GTC Azure、Ghibli Trofeo、Grecale Trofeo、McLaren 750S 及 6 台 911（Carrera GTS ×4 / Turbo / Carrera 4 GTS Cabriolet）；售出 Urus S、Continental GT Azure、911 Carrera GTS / Carrera S / Carrera 4S Cabriolet；Carsensor 降价约 20 台（Artura −170 万 / −220 万、Artura Spider −140 万、911 Carrera GTS Cabriolet −120 万、Ghibli Trofeo −100 万等，Maserati 多台小幅下调）；`maps.py` 新增 Phantom 车型翻译；45 台与 Cornes 同价的 Cornes 店车未抓详情 |
+| 2026-12-05 | 每日增量更新：712 台（新增 22、售出 17、调价 6）；Cornes Ferrari 页新增 Roma Spider（大阪，2025）、Purosangue（芝，2024），/usedcar 页无变化；Carsensor 新增 296 GTS、Purosangue（2026）、Urus SE（价格面议）、McLaren Artura、10 台 Maserati（Grecale GT ×4 / Grecale Trofeo ×2 / Levante Trofeo / Levante Modena / Ghibli GT Hybrid / GranTurismo Trofeo）及 6 台 911（Carrera ×2 / Carrera GTS Cabriolet ×3 / Carrera 4 GTS Cabriolet）；售出 Bentayga Azure、Continental GTC Speed、6 台 Maserati（Grecale ×4 / Levante ×2）、McLaren GT、Artura 及 7 台 911；Carsensor 调价 6 台（Artura −200 万、911 Carrera 4 GTS −89 万、Ghibli F Tributo / Grecale GT −40 万等）；46 台与 Cornes 同价的 Cornes 店车未抓详情；AU7535050059 标题含「カレラSAW」（轮毂名）被误判为 Carrera S，已手工修正为 Carrera |
