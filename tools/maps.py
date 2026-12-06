@@ -76,7 +76,7 @@ SHOPW=[("ポルシェセンター","Porsche Centre "),("認定中古車センタ
 ("大阪中古車ショールーム","Osaka Pre-owned Showroom"),("ショールーム"," Showroom"),("芝","Shiba"),("麻布","Azabu"),("東京","Tokyo"),("大阪","Osaka"),("横浜","Yokohama"),("名古屋","Nagoya"),
 ("福岡","Fukuoka"),("札幌","Sapporo"),("広島","Hiroshima"),("神戸","Kobe"),("京都","Kyoto"),("仙台","Sendai"),("心斎橋","Shinsaibashi"),("浜田山","Hamadayama"),("世田谷","Setagaya"),
 ("目黒","Meguro"),("青山","Aoyama"),("港北","Kohoku"),("千葉","Chiba"),("埼玉","Saitama"),("浦和","Urawa"),("大宮","Omiya"),("静岡","Shizuoka"),("浜松","Hamamatsu"),("沼津","Numazu"),
-("岡山","Okayama"),("高松","Takamatsu"),("松山","Matsuyama"),("熊本","Kumamoto"),("鹿児島","Kagoshima"),("新潟","Niigata"),("金沢","Kanazawa"),("長野","Nagano"),("宇都宮","Utsunomiya"),
+("岡山","Okayama"),("高松","Takamatsu"),("松山","Matsuyama"),("松本","Matsumoto"),("熊本","Kumamoto"),("鹿児島","Kagoshima"),("新潟","Niigata"),("金沢","Kanazawa"),("長野","Nagano"),("宇都宮","Utsunomiya"),
 ("高崎","Takasaki"),("つくば","Tsukuba"),("水戸","Mito"),("幕張","Makuhari"),("湘南","Shonan"),("川崎","Kawasaki"),("相模原","Sagamihara"),("厚木","Atsugi"),("立川","Tachikawa"),
 ("練馬","Nerima"),("足立","Adachi"),("江戸川","Edogawa"),("品川","Shinagawa"),("渋谷","Shibuya"),("新宿","Shinjuku"),("杉並","Suginami"),("八王子","Hachioji"),("町田","Machida"),
 ("岐阜","Gifu"),("四日市","Yokkaichi"),("奈良","Nara"),("堺","Sakai"),("北摂","Hokusetsu"),("西宮","Nishinomiya"),("姫路","Himeji"),("宮崎","Miyazaki"),("大分","Oita"),("長崎","Nagasaki"),
