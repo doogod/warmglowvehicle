@@ -24,7 +24,7 @@ SHOP_EN = {
 "グラーツオートモビール":"Graz Automobile","グレート・インターナショナル":"Great International","ケーエムオートワークス 福岡店":"KM Autoworks Fukuoka","ゲレンデ&ハイエンドSUV専門店 G class":"G Class",
 "コーンズ 大阪中古車ショールーム":"Cornes Ferrari Osaka (Pre-owned)","コーンズ 芝ショールーム":"Cornes Ferrari Shiba, Tokyo","サンコーエアポート":"Sanko Airport","サンシンオート プレミアムカー専門店":"Sanshin Auto",
 "ジャガー・ランドローバー 福山ラウンジ":"Jaguar Land Rover Fukuyama","スクーデリア博多株式会社 車両品質評価書導入店":"Scuderia Hakata","スピリット SPIRITO":"Spirito","スマイルカーズ坂戸店":"Smile Cars Sakado",
-"テイクパワー/Takepower":"Takepower","テイクパワー北大阪/Takepower北大阪":"Takepower Kita-Osaka","トップランク 本店":"Top Rank","トップランク 杉並":"Top Rank Suginami","トップランク 西宮":"Top Rank Nishinomiya",
+"テイクパワー/Takepower":"Takepower","テイクパワー北大阪/Takepower北大阪":"Takepower Kita-Osaka","トップランク 本店":"Top Rank","トップランク 中央":"Top Rank Chuo","トップランク 杉並":"Top Rank Suginami","トップランク 西宮":"Top Rank Nishinomiya",
 "ナポレオンオート":"Napoleon Auto","パンダ自動車":"Panda Jidosha","ビジレンネクスト 宝塚本店":"Bizilen Next Takarazuka","ファミリア":"Familia","フェラーリ正規ディーラー European Version HAKATA":"Ferrari dealer European Version Hakata",
 "フェラーリ正規ディーラー GRAN TESTA 金沢":"Ferrari dealer Gran Testa Kanazawa","フェラーリ正規ディーラー GRAN TESTA 長野":"Ferrari dealer Gran Testa Nagano","フェラーリ正規ディーラー エムオート・イタリア":"Ferrari dealer M Auto Italia",
 "フェラーリ正規ディーラー オートカヴァリーノ":"Ferrari dealer Auto Cavallino","フェラーリ正規ディーラー オートスペチアーレALC MOTORS GROUP":"Ferrari dealer Auto Speciale (ALC Motors)","フェリークインターナショナル":"Felique International",
